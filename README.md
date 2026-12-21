@@ -21,6 +21,7 @@ I enjoy turning security concepts into practical tools, experimenting with syste
 
 - **Network & wireless security** — traffic analysis, intrusion detection, and wireless threats.
 - **Mobile application security** — Android security, static analysis, and insecure data exposure.
+- **Cloud security** — AWS IAM, identity misconfigurations, and least-privilege access.
 - **Offensive & defensive security** — practical security testing, detection, and mitigation.
 - **Security research & engineering** — exploring problems and building useful, maintainable tools.
 
@@ -32,6 +33,7 @@ I approach security as an engineering discipline: understand the threat, validat
 | --- | --- |
 | [**KeyHound**](https://github.com/public0x/KeyHound) | A Python static-analysis tool that scans Android APKs for hardcoded secrets and insecure-storage indicators. It masks detected secrets and produces a local JSON report. |
 | [**Wireless Network IDS**](https://github.com/public0x/wireless-network-ids) | A Python and Scapy-based wireless intrusion detection project that monitors 802.11 management frames for deauthentication activity, rogue access points, and unknown access points. |
+| [**Cloud IAM Auditor**](https://github.com/public0x/cloud-iam-auditor) *(in development)* | A Python-based, read-only AWS IAM security auditing project. The initial focus is explainable findings, least-privilege access, and automated tests using mocked AWS responses. |
 | [**CellShield**](https://github.com/public0x/CELLSHIELD) | An Android research prototype exploring detection of fake cellular base stations through signal, operator, and network-mode indicators, with user-guided mitigation. **The repository includes an institutional intellectual-property notice; check its terms before reuse or redistribution.** |
 
 ## Experience
@@ -58,7 +60,7 @@ I approach security as an engineering discipline: understand the threat, validat
 | Hack The Boo (Hack The Box) · Oct 2025 | 570th of approximately 2,900; 10/23 challenges |
 | 3108CTF: Bayang Satria · Aug 2025 | 98th of 711 |
 | AWS Skills to Jobs CTF (SANS) · Oct 2025 | Participant |
-| Break The Enigma CTF · Mar 2025 | Participant |
+| Break The Enigma · Mar 2025 | Participant |
 
 ## Certifications
 
